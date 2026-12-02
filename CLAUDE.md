@@ -86,6 +86,8 @@ yarn watch
 `package.json` の `resolutions` は、ava 8（`@vercel/nft`）・nyc 18（`test-exclude`）・typescript-eslint が引く
 `glob` 11〜13 / `minimatch` 10 の moderate（GHSA-3g3m-2fjr-6pw4 / GHSA-g3hv-75wg-m249）を修正版へ逃がすためのもの。
 開発用の依存だけで、公開パッケージの利用者には関係しない。親が修正版を要求するようになったら外す。
+minimatch は 2026-12 に high（GHSA-cf2h-pxjq-68xw、11.0.6 以前）のため `^11.0.7` へ上げた。
+`tar` 7（ava → `@vercel/nft` → `@mapbox/node-pre-gyp` 2.0.3）の high（GHSA-98v3-7xjr-fg83 / GHSA-25mm-r35j-6hgm）は修正版が 8.0.0 だけで、親が `^7.4.0` のため残っている。
 
 - ESLint は 9 に留めている。`eslint-plugin-eslint-comments` が ESLint 10 で動かない（`context.getSourceCode is not a function`）
 - TypeScript は 5 系に留めている（6 は `moduleResolution: Node` を拒否する。7 は typescript-eslint が未対応）

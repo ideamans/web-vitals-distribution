@@ -99,8 +99,8 @@
     "**/test-exclude/glob": "^14.0.4",
     "**/@vercel/nft/glob": "^14.0.4",
     "**/@typescript-eslint/typescript-estree/glob": "^14.0.4",
-    "**/test-exclude/minimatch": "^11.0.5",
-    "**/@typescript-eslint/typescript-estree/minimatch": "^11.0.5",
-    "**/glob/minimatch": "^11.0.5"
+    "**/test-exclude/minimatch": "^11.0.7",
+    "**/@typescript-eslint/typescript-estree/minimatch": "^11.0.7",
+    "**/glob/minimatch": "^11.0.7"
   }
 }
